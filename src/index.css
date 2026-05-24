@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", "Inter", system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+
+  /* Custom Warm and Earthy African Palette */
+  --color-terra-50: #fff9f5;
+  --color-terra-100: #ffeadd;
+  --color-terra-500: #e07a44;
+  --color-terra-600: #C25E2D; /* Earth clay orange */
+  --color-terra-700: #A34A21;
+  
+  --color-safari-green-50: #f5fbf7;
+  --color-safari-green-100: #e6f6ee;
+  --color-safari-green-400: #4c956c;
+  --color-safari-green-500: #3b8256;
+  --color-safari-green-600: #2C6E49; /* Hope green */
+  --color-safari-green-700: #1B4D32;
+
+  --color-safari-beige-50: #fdfaf4;
+  --color-safari-beige-100: #fefae0; /* Natural sand cream */
+  --color-safari-beige-200: #f4f1de;
+  --color-safari-beige-300: #e5deb3;
+}
+
+/* Custom smooth scrollbar layout */
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-none {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+body {
+  font-family: var(--font-sans);
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-display), var(--font-sans);
+}

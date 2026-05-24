@@ -1,0 +1,6 @@
+{
+  "name": "AfriCoop",
+  "description": "Plateforme solidaire d'e-commerce, micro-financement et logistique communautaire pour l'Afrique.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
